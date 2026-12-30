@@ -51,3 +51,6 @@ streamlit run app.py
 ### Dashboard Capabilities
 - **Sidebar Filters:** Date range selector, Lifecycle stage multiselect, Explicit content toggle & filter, Album type filter (`single` / `album`), plus optional custom CSV upload.
 - **Core Modules:** Song Lifecycle Timeline Visualizer (with album cover art & stage-colored rank/popularity curves), Entry/Exit Flow & Churn Analytics, Lifecycle Stage Distribution, Content Maturity & Format Comparisons, and Popularity Peak-Lag Analysis.
+
+live Streamlit URL:
+https://contentmaturityreleaselifecycleplaylistrotationanalysisofspain.streamlit.app/
